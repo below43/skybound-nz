@@ -168,7 +168,7 @@ const Icon = {
 
 // ─── Abstract hero graphic ────────────────────────────────────────────────────
 const HeroGraphic = () => (
-  <svg viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
+  <svg viewBox="30 20 420 320" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
     {/* Soft glow */}
     <ellipse cx="240" cy="180" rx="200" ry="150" fill="url(#glow)" opacity="0.35"/>
 
@@ -369,7 +369,7 @@ const Hero = () => (
       </div>
 
       <div className="flex justify-center items-center">
-        <div className="w-full max-w-md aspect-square">
+        <div className="w-full max-w-xl aspect-[4/3]">
           <HeroGraphic/>
         </div>
       </div>
