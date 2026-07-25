@@ -288,8 +288,7 @@ const Nav = ({ scrolled }: { scrolled: boolean }) => {
         <nav className="hidden md:flex items-center gap-7">
           {NAV_LINKS.map(l => (
             <button key={l.id} onClick={() => go(l.id)}
-              className="text-sm font-medium transition-colors hover:text-blue-600"
-              style={{ color: scrolled ? C.slate : '#1f2937' }}>
+              className={`cursor-pointer text-sm font-medium transition-colors hover:text-blue-600 ${scrolled ? 'text-slate-700' : 'text-gray-800'}`}>
               {l.label}
             </button>
           ))}
@@ -301,7 +300,7 @@ const Nav = ({ scrolled }: { scrolled: boolean }) => {
           Contact Us
         </a>
 
-        <button className="md:hidden" style={{ color: C.ink }} onClick={() => setOpen(v => !v)}>
+        <button className="md:hidden cursor-pointer" style={{ color: C.ink }} onClick={() => setOpen(v => !v)}>
           {open ? <Icon.X/> : <Icon.Menu/>}
         </button>
       </div>
@@ -309,7 +308,7 @@ const Nav = ({ scrolled }: { scrolled: boolean }) => {
       {open && (
         <div className="md:hidden bg-white border-t px-6 py-5 flex flex-col gap-4" style={{ borderColor: C.border }}>
           {NAV_LINKS.map(l => (
-            <button key={l.id} onClick={() => go(l.id)} className="text-sm font-medium text-left" style={{ color: C.slate }}>
+            <button key={l.id} onClick={() => go(l.id)} className="cursor-pointer text-sm font-medium text-left text-slate-700 transition-colors hover:text-blue-600">
               {l.label}
             </button>
           ))}
@@ -866,11 +865,11 @@ const Footer = () => (
             style={{ color: 'rgba(255,255,255,0.45)' }}>
             <Icon.Mail/>hello@skybound.co.nz
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+          {/* <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
             className="flex items-center gap-2 text-xs transition-colors hover:text-white"
             style={{ color: 'rgba(255,255,255,0.45)' }}>
             <Icon.LinkedIn/>LinkedIn
-          </a>
+          </a> */}
         </div>
       </div>
     </div>
