@@ -1,0 +1,10 @@
+{
+  "description": "Skybound Consulting delivers secure, cloud-native software platforms tailored for organizations with complex workflows, enhancing efficiency and reducing risk.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
