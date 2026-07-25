@@ -338,7 +338,6 @@ const Hero = () => (
       <div>
         <div className="inline-flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-full mb-7"
           style={{ background: `${C.blue}12`, color: C.blue, border: `1px solid ${C.blue}25` }}>
-          <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: C.blue }}/>
           New Zealand · Enterprise Software Consultancy
         </div>
         <h1 className="text-5xl md:text-[3.4rem] font-bold tracking-tight leading-[1.1] mb-6" style={{ color: C.ink }}>
