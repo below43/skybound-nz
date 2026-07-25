@@ -359,7 +359,7 @@ const Hero = () => (
             <Icon.ArrowRight/>
           </a>
           <button onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold transition-all hover:bg-white"
+            className="cursor-pointer inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold transition-all hover:bg-white"
             style={{ color: C.navy, border: `1.5px solid ${C.navy}25`, background: 'rgba(255,255,255,0.6)' }}>
             Our Services
             <Icon.ArrowRight/>
